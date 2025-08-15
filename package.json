@@ -1,0 +1,63 @@
+{
+  "name": "real-estate-server",
+  "version": "1.0.0",
+  "description": "Clean Architecture Real Estate API with TypeScript, Express, and Dependency Injection",
+  "main": "build/server.js",
+  "type": "module",
+  "scripts": {
+    "build": "rimraf build && tsc",
+    "start": "node build/server.js",
+    "dev": "concurrently \"tsc --watch\" \"nodemon build/server.js\"",
+    "dev:ts": "ts-node --esm src/server.ts",
+    "clean": "rimraf build logs",
+    "lint": "echo \"Linting not configured yet\"",
+    "test": "echo \"Tests not configured yet\"",
+    "postinstall": "npm run build"
+  },
+  "keywords": [
+    "real-estate",
+    "api",
+    "typescript",
+    "clean-architecture",
+    "express",
+    "dependency-injection"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.864.0",
+    "@aws-sdk/lib-storage": "^3.864.0",
+    "@terraformer/wkt": "^2.2.1",
+    "axios": "^1.11.0",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "inversify": "^7.7.1",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "reflect-metadata": "^0.2.2",
+    "swagger": "^0.7.5",
+    "swagger-ui": "^5.27.1",
+    "uuid": "^11.1.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/morgan": "^1.9.10",
+    "@types/node": "^24.2.1",
+    "@types/terraformer__wkt": "^2.0.3",
+    "@types/uuid": "^10.0.0",
+    "@types/winston": "^2.4.4",
+    "concurrently": "^9.2.0",
+    "nodemon": "^3.1.10",
+    "rimraf": "^6.0.1",
+    "shx": "^0.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
